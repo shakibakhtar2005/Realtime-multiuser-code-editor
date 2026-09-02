@@ -415,14 +415,6 @@ io.on('connection', (socket) => {
         io.to(socketId).emit(ACTIONS.CODE_CHANGE, { code });
     });
 
-    socket.on(ACTIONS.SENDING_SIGNAL, payload => {
-        io.to(payload.userToSignal).emit(ACTIONS.USER_JOINED_VIDEO, { signal: payload.signal, callerID: payload.callerID });
-    });
-
-    socket.on(ACTIONS.RETURNING_SIGNAL, payload => {
-        io.to(payload.callerID).emit(ACTIONS.RECEIVING_RETURNED_SIGNAL, { signal: payload.signal, id: socket.id });
-    });
-
     socket.on('disconnecting', () => {
         const rooms = [...socket.rooms];
 
