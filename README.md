@@ -4,7 +4,7 @@ A real-time, multi-user code editor where multiple people can join the same room
 
 ## 🚀 Live Demo
 
-[(https://realtime-multiuser-code-editor-1zk4.onrender.com)]
+[(https://realtime-multiuser-code-editor.onrender.com)]
 
 
 ## Screenshots
